@@ -1,0 +1,27 @@
+<h1>Tasty Steps🥞</h1>
+
+<div>
+  <label for="recipe-select"><strong>Choose a recipe:</strong></label>
+  <select id="recipe-select" onchange="changeRecipe()">
+    <option value="pancakes">🥞 Pancakes</option>
+    <option value="omelette">🍳 Omelette</option>
+    <option value="salad">🥗 Salad</option>
+    <option value="smoothie">🥤 Smoothie</option>
+  </select>
+</div>
+
+<div id="recipe">
+  <h2 id="recipe-title">Pancakes</h2>
+  <p id="ingredients"><strong>Ingredients:</strong> Flour, Milk, Eggs</p>
+
+  <h3>Steps:</h3>
+  <p id="step-text">Step 1: Mix flour and milk.</p>
+
+  <div class="buttons">
+    <button onclick="prevStep()">⏮️ Previous</button>
+    <button onclick="readStep()">🔊 Read Aloud</button>
+    <button onclick="nextStep()">⏭️ Next</button>
+  </div>
+</div>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
